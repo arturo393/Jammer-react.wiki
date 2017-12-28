@@ -1,6 +1,7 @@
 Welcome to the Jammer-react Worklog!
-
 # Jueves 28 de Diciembre
+
+# Meircoles 27 de Diciembre
 Se realizaron pruebas en un camión, el resumen de las pruebas es:
 ## Harware
 - VIN / GND / JAMIN / DOORIN / DOUT / DIN /JAMOUT OK !
@@ -8,14 +9,12 @@ Se realizaron pruebas en un camión, el resumen de las pruebas es:
 
 ### Mejoras 
 - Agregar LED para indicar funcionamiento de cada Pin.
-- 
 ## Softare
 - Cuenta del jammer alert / reinicio de la puerta / mensaje led  OK !
 ### Mejoras
 - Envíar señal de funcionamiento para monitrorear a través del GPS.
 - Indicador en Plataforma web del estado del sensor.
 - Lectura serial a través del smartphon.
-
 ## Por Haer
 - Investigar funcioamiento de la detección del jammer.
 - analizar espectro.
