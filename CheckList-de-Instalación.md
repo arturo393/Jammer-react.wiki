@@ -1,6 +1,7 @@
-# Introducción Resumen de la lista de materiales necesarios la instalación, pruebas para revisar el funcionamiento y errores comunes.
+# Introducción
+Resumen de la lista de materiales necesarios la instalación, pruebas para revisar el funcionamiento y errores comunes.
   
-\newpage
+
 
 
 # Materiales para la instalación
