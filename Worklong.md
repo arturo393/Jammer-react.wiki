@@ -1,5 +1,9 @@
 Welcome to the Jammer-react Worklog!
-# Jueves 28 de Diciembre
+
+# Miercoles 3 de Enero 2018
+Se realiza la instalación en un camión y estamos a al espera de de las pruebas.
+Falta instalar el Anti-Jammer en el auto del Angel y del Mauricio.
+Se hace un checklist para la instalación.
 
 # Meircoles 27 de Diciembre
 Se realizaron pruebas en un camión, el resumen de las pruebas es:
@@ -9,6 +13,7 @@ Se realizaron pruebas en un camión, el resumen de las pruebas es:
 
 ### Mejoras 
 - Agregar LED para indicar funcionamiento de cada Pin.
+- Botón de reset.
 ## Softare
 - Cuenta del jammer alert / reinicio de la puerta / mensaje led  OK !
 ### Mejoras
