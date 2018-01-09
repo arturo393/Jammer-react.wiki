@@ -1,5 +1,26 @@
 Welcome to the Jammer-react Worklog!
+# Martes 9 de Enero
+Las pruebas en el auto del Angel detectaron el GPS es muy sensible dentro de la ciudad por lo que se va a probar con diferentes senisbilidades. Le entregué al Angel los siguientes GPS.
+- ID 6098 High Sensitive.
+- ID 5963 Medium Sensitive.
+- ID 6582 Low Sensitive.
 
+El día de hoy se espera instalar el 5963.
+
+Además se prueba el conector del case y queda listo para fabricar 10 unidades.
+
+# Viernes 5 de Enero
+Se realizan pruebas de detección del Jammer para configurar el nuevo tiempo detección. Las condiciones fueron las siguientes:
+- Jammer detrás del auto del Angel en terreno abierto a una distancia de 3 (m).
+- El GPS detecta 2 minutos depués de encender el jammer.
+- La detección duró 2 minutos y 30 segundos consecutivos.
+
+En conclusión se configura el GPS con Timeout de 60 segundos con Pulse duration 0.  Se realizó la instalación en un camión Volvo antiguo(revisar modelo) y se hicieron las pruebas de funciomiento inicial. Todo resultío bién. 
+Por último se deja instalado un Anti-Jammer + GPS con alta sensibildad en el auto del Angel para probar el funcionamiento.
+# Jueves 4 de Enero
+Se realizan las pruebas con las primeras fallas. Los resultados fueron:
+- El sensor de puerta es crítico. La puertda debe quedar bien cerrada.
+- El detector de jammer del GPS es muy sensible. 
 # Miercoles 3 de Enero 2018
 Se realiza la instalación en un camión y estamos a al espera de de las pruebas.
 Falta instalar el Anti-Jammer en el auto del Angel y del Mauricio.
