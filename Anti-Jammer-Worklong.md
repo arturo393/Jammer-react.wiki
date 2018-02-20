@@ -4,7 +4,13 @@ Welcome to the Jammer-react Worklog!
 Se realiza una revisión del camión FSBC-99 Syrus ID 1351. El camión se detuvo repentinamente en la carretera. Mi hipotesis es que el Syrus 2G, bajo ciertas condiciones desconocidas, detecta jammer por mucho tiempo (incluso horas) lo que hace que el protocolo antijmmer funcione por horas. Para evitar este problema, agregué el GPS por un Teltonika FMA con la configuración Low Sensitive + 90 (s) con el antijammer. Cuando fuí a instalar me di cuenta que sensor de puerta no conmutaba y estaba pegado en 28 volts aproximadamente. Debido  a esta razón decidí no conectar el antijammer y solo actualizar la configuración del Syrus ID 1351 a la utlima versión. El Syrus ID 1351 dejo de actualizar a las 13:00 del 19/2/2018 ,justo al momento de la invertención. Mi hipotesis que conecté mál la tierra y tengo que revisarla.
 
 Debido a todos los problemas de instalación, tuve una reunión con Harold para coordinar nuevos trabajos de instalación con una planificación.
-  
+
+Para solucionar los problemas se proponen los siguientes desarrollos:
+1. Agregar un boton de reseteo del Antijammer en caso de que el jammer se quede estancado se pueda encender cuando las puertas están cerradas.
+2. En el software agregar una rutina que verifique si el jammer ha estado más de 20 min funcionando y que deshabilite el protocolo antijammer durante 10 minutos.
+3. De alguna forma resetear el GPS (detector de jammer) en caso de detectar jammer por más de 20 minutos.
+
+
 # Martes 9 de Enero
 Las pruebas en el auto del Angel detectaron el GPS es muy sensible dentro de la ciudad por lo que se va a probar con diferentes senisbilidades. Le entregué al Angel los siguientes GPS.
 - ID 6098 High Sensitive.
@@ -21,12 +27,12 @@ Se realizan pruebas de detección del Jammer para configurar el nuevo tiempo det
 - El GPS detecta 2 minutos depués de encender el jammer.
 - La detección duró 2 minutos y 30 segundos consecutivos.
 
-En conclusión se configura el GPS con Timeout de 60 segundos con Pulse duration 0.  Se realizó la instalación en un camión Volvo antiguo(revisar modelo) y se hicieron las pruebas de funciomiento inicial. Todo resultío bién. 
+En conclusión se configura el GPS con Timeout de 60 segundos con Pulse duration 0.  Se realizó la instalación en un camión Volvo antiguo(revisar modelo) y se hicieron las pruebas de funciomiento inicial. Todo resultío bién.
 Por último se deja instalado un Anti-Jammer + GPS con alta sensibildad en el auto del Angel para probar el funcionamiento.
 # Jueves 4 de Enero
 Se realizan las pruebas con las primeras fallas. Los resultados fueron:
 - El sensor de puerta es crítico. La puertda debe quedar bien cerrada.
-- El detector de jammer del GPS es muy sensible. 
+- El detector de jammer del GPS es muy sensible.
 # Miercoles 3 de Enero 2018
 Se realiza la instalación en un camión y estamos a al espera de de las pruebas.
 Falta instalar el Anti-Jammer en el auto del Angel y del Mauricio.
@@ -38,7 +44,7 @@ Se realizaron pruebas en un camión, el resumen de las pruebas es:
 - VIN / GND / JAMIN / DOORIN / DOUT / DIN /JAMOUT OK !
 - 1WIREOUT / 1WIREIN / 1WIREOUT SIN PROBAR
 
-### Mejoras 
+### Mejoras
 - Agregar LED para indicar funcionamiento de cada Pin.
 - Botón de reset.
 ## Softare
