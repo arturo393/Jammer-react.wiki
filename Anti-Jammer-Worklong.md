@@ -1,6 +1,8 @@
 Welcome to the Jammer-react Worklog!
-
-
+# Miercoles 28 de Febrero
+#### Lab
+* Se fabrica el cable serial. Verde TXD / Amarillo RXD / Nergro GND.
+* Se revisa el camión Caiquen prueba y aún no funciona.
 # Martes 27 de Febrero
 
 #### Instalación
