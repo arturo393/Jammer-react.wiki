@@ -1,6 +1,64 @@
 Welcome to the Jammer-react Worklog!
 
-# Lunes 10 de Enero
+
+# Martes 27 de Febrero
+
+#### Instalación
+* Se trabaja en el camión BVZK-14 instalando un caiquén en el cable J1708(Verde/Naranjo).
+* Se instala pelando el cable en la parte del piloto abajo a la izquierda detras el conector Deutch 9 pines.
+* Se agregó un Syrus 2G ID 6597 y quedó en la plataforma de Trlira como "Caiquen pruebas".
+
+#### Pruebas
+##### Caiquen
+* El error de la comunicación entre el Caiquén y el Syrus era que los jumpers para la comunicación RS232 estaban mal puestos. Al ponerlos correctamente la counicación funcionó y se vió reflejada en la plataforma.
+* Al cambiar de empresa en la plataforma, el Caiquén por alguna extraña razón dejó de funcionar.
+##### Antijammer
+* Encendí el jammer y aproximadamente después de 3 minutos el motor lo detectó y como estaban las puertas abiertas el motor se detuvo.
+* El botón de reinicio funcionó correctamente.
+* El tiempo de 5 min de reinicio funcionó correctamente.
+
+#### Problemas
+* El caiquen dejó de funcionar. Reviar la conexión.
+* Poner un cable más largo para la comunición serial para usar un solo Syrus.
+
+
+# Miercoles 21 de Febrero
+##### Lab
+* Se actualiza el checklist de instalación y pruebas para comenzar los trabajos del antijammer. El tema del Caiquén está pendiente porque no tenemos más equipos.
+
+#### Arreglos
+* Se les quita la conexión del relé a los camiones FSBC-99, FTZJ-61 y FVBD-55; aún tienen antijammer.
+* Se le retira el Antijammer al camión DKRG-82 y DCVL-31; se recupera el hardware.
+* Pensaba que estaba el Caiquén esn el DCVL-31 pero me equivoqué. El DPLH-82 no tiene Caiquén. Es posible que el FYPD-13 tenga el Caiquén instalado, más no funcionando.
+
+#### Instalación
+* Camión modelo Freighliner Argossy  patente BVZK-14.
+* Equipo Antijammer v1 con Teltonika ID 6599.
+* Configuración 60(s)/Low Sensitive
+* Sensor de puerta magnético N.C..
+* Boton de reset para Antijammer.
+* Lugar de instalación: Consola de techo, parte central.
+
+## Problemas de Instalación
+1. Encontrar el GPS dentro de un camión. Solución: Anotar Modelo/Patente/Lugar de instalación/fecha.
+2. El sensor magnético de puerta no se puede atornillar por el espacio que hay. Solución: comprar s sensor de puerta de vehículo.
+3. Asegurar energía eléctrica de la red para trabajar en el vehículo.Solución: Comprar alagardor.
+4. Constante movimiento del camión. Solución: Estacionar el camión el sitio del lado.
+5. Falta de GPS Syrus y Teltonika configurados. Solución: Pedir a Mauricio.
+6. Falta de herramientas.
+
+
+# Martes 20 de Enero
+Se arregla el panel de pruebas y se ordena el trabajo. Planificamos para realizar instalaciones durante 1 mes. El objetivo será trabajar solo en camione que estén en Santiago para monitorear su funcioanmiento durante 1 mes. La cantidad de pruebas serán:
+1. La primera semana, instalación de Antijammer y Caiquén con ayuda de B-Electronics.
+2. La segunda semana , se hará un monitoreo diario del funcionamiento.
+3. La tercera semana se haran pruebas día por medio.
+4. La cuarta semana se hara solo una prueba.
+5. Finalmente se realizara una prueba mensual.
+
+Debido a la demanda de camiones de TRLira solo se tendra un camión para las pruebas. La instalación comenzara mañana Miercoles 21 de Feb.
+
+# Lunes 19 de Enero
 Se realiza una revisión del camión FSBC-99 Syrus ID 1351. El camión se detuvo repentinamente en la carretera. Mi hipotesis es que el Syrus 2G, bajo ciertas condiciones desconocidas, detecta jammer por mucho tiempo (incluso horas) lo que hace que el protocolo antijmmer funcione por horas. Para evitar este problema, agregué el GPS por un Teltonika FMA con la configuración Low Sensitive + 90 (s) con el antijammer. Cuando fuí a instalar me di cuenta que sensor de puerta no conmutaba y estaba pegado en 28 volts aproximadamente. Debido  a esta razón decidí no conectar el antijammer y solo actualizar la configuración del Syrus ID 1351 a la utlima versión. El Syrus ID 1351 dejo de actualizar a las 13:00 del 19/2/2018 ,justo al momento de la invertención. Mi hipotesis que conecté mál la tierra y tengo que revisarla.
 
 Debido a todos los problemas de instalación, tuve una reunión con Harold para coordinar nuevos trabajos de instalación con una planificación.
@@ -9,7 +67,7 @@ Para solucionar los problemas se proponen los siguientes desarrollos:
 1. Agregar un boton de reseteo del Antijammer en caso de que el jammer se quede estancado se pueda encender cuando las puertas están cerradas.
 2. En el software agregar una rutina que verifique si el jammer ha estado más de 20 min funcionando y que deshabilite el protocolo antijammer durante 10 minutos.
 3. De alguna forma resetear el GPS (detector de jammer) en caso de detectar jammer por más de 20 minutos.
-
+4. Revisar la velocidad del vehículo para apagar el motor (por seguridad). Revisar una velocidad segura.
 
 # Martes 9 de Enero
 Las pruebas en el auto del Angel detectaron el GPS es muy sensible dentro de la ciudad por lo que se va a probar con diferentes senisbilidades. Le entregué al Angel los siguientes GPS.
