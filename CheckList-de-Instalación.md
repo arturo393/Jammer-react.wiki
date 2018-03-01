@@ -19,10 +19,6 @@ Resumen de la lista de materiales necesarios la instalación, pruebas para revis
 * [ ] Jammer.
 * [ ] Inversor para Jammer.
 
-# Instrucciones de Instalación
-
-* Revisar planos para y diagrama de conección.
-
 # Para la instalación Instalación
 
 - [ ] Configurar GPS Teltonika con detección de Jammer (ver carpeta Teltonika >> Configuraciones >> FMA Empresas 1.1.28.2 y detección jamming.xml).
