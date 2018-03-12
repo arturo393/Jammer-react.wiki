@@ -1,4 +1,31 @@
 Welcome to the Jammer-react Worklog!
+# Martes 6 de Marzo
+#### Caiquen
+Se trabaja en el BVZK-14 durante todala tarde Se probaron 3 GPS Syrus 2g de Safecar y 3 GPS Syrus 2G de TRLira. Se probaron 2 tipos de Caiquen.
+Sólo se prueba la lectura del Caiquen con el nuevo, falta probar con el antiguo.
+Se probó el envío de datos con los 5 GPS y solo los de Safecar recibieron los datos en al paltaforma. No todos los Syrus funcionan para el envío de datos.
+Se revisa la plataforma para verificar los permisos de lectuca del Caiquien y a edison le faltaban los permisos para leer.
+
+##### Por hacer
+1. Lectura con caiquen viejo
+2. Recuperar caiquen 13 y 14.
+3. Cambiar privilegios Edison
+4. Mover de lugar el GPS.
+5. CAmbiar el GPS 6565 a TRlira.
+6. Mostrar Avance de caiquen a edison para juvenal.
+
+
+
+##### Antijammer
+1. Se prueba la configuración antijammer 60(s) low sensitive.
+2. No se detectó jammer con teltonika, revisar configuración.
+3. Circuito JM funcioná OK.
+4. Se instala un teltonika fma 120 ID 5571 en un camión KGBT-17.
+5. Se instala un teltonika fma 120 ID 5963 en un camión KGWZ-14.
+6. Arreglar configuración de GPS en plataforma. (Crear una nueva con SOS y antijammer).
+7. Soldar pushbotton para reset.
+8. Pauta para pruebas.
+
 # Miercoles 28 de Febrero
 #### Lab
 * Se fabrica el cable serial. Verde TXD / Amarillo RXD / Nergro GND.
