@@ -13,6 +13,7 @@ Resumen de la lista de materiales necesarios la instalación, pruebas para revis
 * [ ] Interruptor/Pulsador doble parala energía Anti-Jammer.
 * [ ] Sensor de puerta ( Puerta Cerrada = Negativo : Puerta Abierta = Abierto)
 * [ ] Relé Corta Corriente
+* [ ] Led 12 volt.
 * [ ] Plano de instalación de Corta corriente
 * [ ] Plano de cables de Anti-Jammer
 * [ ] Plano de cables del GPS.
@@ -25,6 +26,7 @@ Resumen de la lista de materiales necesarios la instalación, pruebas para revis
 - [ ] Configurar Antijammer a la última versión.
 - [ ] Instalar sensor de puerta NC.
 - [ ] Instalar Interruptor/Pulsador doble para la energía del Antijammer dentro de la cabina del chofer.
+- [ ] Instalar LED de 12 volt entre positivo y salida Jammer de teltonika.
 - [ ] Ubicar cable positivo.
 - [ ] Ubicar cable negativo.
 - [ ] Ubicar cable pulsador positivo y negativo.
@@ -44,7 +46,7 @@ Resumen de la lista de materiales necesarios la instalación, pruebas para revis
 # Protocolo Antijammer
 1. Se revisa si hay Jammer constantemente.
 2. Si se detecta Jammer por más de 90 (s) consecutivos, se activa la alerta de Jammer. De lo contrario no se activa la alerta de Jammer.
-3. La alerta de Jammer se mantiene activa durante la detección de más de 90 (s) y se mantiene activa durante 90 (s) d más desde la ultima detección.   
+3. La alerta de Jammer se mantiene activa durante la detección de más de 90 (s) y se mantiene activa durante 90 (s) d más desde la ultima detección.
 4. Si durante el período de alerta de Jammer se abre cualquier puerta del vehículo, el motor del vehículo se apaga y queda deshabiltiado para el encendido.
 5. Mientras el vehículo se encuentre en alerta de Jammer en vehículo no podra encender.
 6. Una vez terminada la alerta de Jammer, se esperará por 5 minutos para habilitar el ecendido del vehículo.

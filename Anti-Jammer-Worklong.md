@@ -1,4 +1,132 @@
 Welcome to the Jammer-react Worklog!
+
+
+
+# Lunes 19 de marzo
+### Caiquen
+1. Se revisa el Volvo FH 2018 patente KGWZ-14 ID 5963 Teltonika / KGWZ-14 QA ID 4757 Syrus 2G (tiene dos GPS).
+2. Se revisa el Freighliner Cascadia patente KBBF-14 ID 6399 Teltonika / ID 6790 Syrus 2G.
+3. Se instala en el Freighliner Cascadia FJSX-67 ID 1351 Syrus 2G.
+### Consideraciones
+1. Algunos datos no se ven en la plataforma y se habla con Guala para que revise si están llegando bien a la base de datos.
+2. Edison está al tanto del los camiones que tienen instalado el Caiquen. Quedamos en probar de aquí al Miercoles, si funciona y quedan satisfecho con el funcionamiento, Diego va a hablar con Juvenal para instalar a toda la flota (en los modelos que se pueda).
+
+### Por hacer
+1. Revisar que los datos lleguen a la base de datos.
+2. Averiguar porque no se ven en el resumen.
+3. Hacer el seguimiento de los vehiculos.
+4. Cambiar el Gps ID 6790 a TRLira con el ID KBBF-14 QA.
+5. Quitar el GPS Caiquen Prueba de TRLira.
+
+
+# Jueves 15 de Marzo
+### Caiquen
+1. Se revisa el KGWZ-14 y está enviando datos a Telemetría.
+2. Se habla con edison pero aún estoy en revisión de la plataforma.
+
+
+# Miercoles 14 de Marzo
+### Antijammer
+1. Se trabaja en TRLira en el KGBT-17 ID 5571 debido a que Edison me dijo que la configuración estaba muy sensible.
+2. Se realizaron pruebas de para escoger la mejor confiuración. Se ralizaron 3 intentos y los 3 se comportó como se esperaba. Al cuarto se comportó de forma inesperada. De todas formas hay detección.
+3. Se dejó una configuración con Timeout = 30 (s) / Pulse With = 0 (s) / Low Sensitive lo que deja una poco menos sensible.
+
+### Por hacer
+1. Prubas de jammer en el laboratorio.
+
+### Caiquen
+1. Se realiza el seguimiento del Volvo FH 2018 KGWZ-14, los datos se ven en ECU Monitor pero no en Telemetría aún.
+2. Realizamos pruebas en la oficina y con Harold nos dimos cuenta que el nuevo firmware de Caiquen agrega un campo más a los datos lo que provoca que estos no se guarden en la plataforma.
+3. Se arregla el problema de los campos y se actualiza la plataforma.
+4. Se realizan pruebas con la nueva plataforma y los datos se ven en Telemetría.
+5. Estoy a la espera de que el camión KGWZ-14 se detenga y realize algún trayecto para se actualice en la plataforma. Aún no se actualiza.
+### Consideraciones
+1. Revisar los cambios en el firmware antes de realizar pruebas.
+
+### Por Hacer
+1. Hablar con Urbano por cambios de firmware.
+2. Revisar camión KGWZ-14 en telemtría.
+3. Explicar plataforma a Edison.
+
+# Martes 13 de Marzo
+Se trabaja en TrLira
+- Mercedez Atego KGBT-17 gps Teltonika ID 5571.
+- Volvo FH 2018 KGWZ-14 gps Teltonika ID 5963.
+
+### Antijammer
+1. Se realiza una revisión del KGBF-17 del funcionamiento Antijammer.
+2. Se configura con Timeout = 0(s) / Pulse With = 0(s) / Low Sensitive para asegurar la detección.
+3. Se agrega un buzzer para que suene cada vez que hay detección de jammer.
+4. Se realizan pruebas detección. El jammer se detecta pero no como se espera.
+
+#### Consideraciones
+1. En la instalación que se hizo el jueves 8 de marzo no se instaló sensor de puerta en el copiloto. Recordar que el Antijammer debe funcionar con ambas puertas.
+2. Al parecer no es el GPS teltonika el que se comporta extaño debido a que los tiempos de detección fueron similares al HKRT-77 con GPS teltonika ID 2768.
+3. La instalación del Antijammer en Volvo FH 2018 KGWZ-14 ID 5963 está pendiente aún por que están probando si falla el corta corriente.
+4. Se podría mover el buzzer al lado contrario donde se instaló el Antijammer para despistar al que roba.
+
+#### Por hacer
+1. Instalación de sensor de puerta HKRT-77 y cablear al Antijammer.
+2. Mover el buzzer hacia el otro extremo del panel.
+3. Revisar configuraciones Antijammer.
+
+### Caiquen
+1. Se realiza una instalación FH 2018 KGWZ-14 gps teltonika ID 5963.
+2. Para la instalación se probaron diferentes gps Syrus 2G y dos tipos de Caiquen con la configuración completa.
+3. La lectura en el coputador de los datos a través del caiquen fue exitosa.
+4. El envió de datos falló con un Surys id ???.
+5. Se instaló el GPS Surys id 4757 del Argossy BVZK-14 porque ese estaba seguro que estuvo enviando datos. Además el BVZK-14 quedó en pana y tiene otro GPS teltonika id 6519.
+6. Se dejó instalado un Syrus 2g ID 4757 + Caiquen y Teltonika ID 5963. Los datos se leen en la plataforma en el módulo ECU Monitor.
+7. Se habla con Harold para ver porque no se ven en el Módulo Telemetría. Nos vamos a juntar mañana en la oficina.
+
+#### Consideraciones
+1. LLevar un Syrus 2g ultra mega probado antes de realizar una instalación. Probar durante días que marque y que envíe datos de prueba de caiquen.
+2. Los datos se ven en la cuenta de TRlira en camión con ID BVZK-14 porque no se ha realizado el cambio de nombre de GPS.
+
+#### Por hacer
+1. Revisar en plataforma porque no se ven los datos del Caiquien.
+2. Realizar el seguimiento del envío de datos.
+
+
+# Lunes 12 de Marzo
+
+### Antijammer
+Se trabaja en Gamboa en el camion Chevrolet NPR HKRT-77 con GPS teltonika ID 2768.
+1. Se retira el teltonika ID 2768 porque dejó de enviar la posición y se cambia por el teltonika ID 6716.
+2. Se instala Antijammer, led indicador de jammer y un boton de reset en caso de que el antijammer falle.
+3. El lugar de instalación es detras del Cluster (detras del velocímertro).
+4. La configuración del Antijammer es Timeout = 0(s) / Pulse With = 0(s) / Low Sensitive debido a que fue la única que pudo detectar Jammer. Tengo que revisar porque sucede esto, sepuede ser el Jammer que funciona mal cuando se calienta o el Teltonika que funciona diferente con firmware FMA1YX.01.28.07.Rev.00.
+5. Se le explica a Jonatan el funcionamiento, queda conforme y queda pendiente el correo con explicación formal.
+ protocolo Antijammer y los accesorios que trae.
+
+#### Consideraciones
+1. El sensor de puerta magnetico tuvo fallas en la instalación pero quedó bien. Este punto es crítico porque si el sensor de puerta queda suelto es posible que el motor del camión se detenga cuando en movimiento, esto es muy peligroso. Para esto necesitamos tener los sensores correctos.
+2. El antijmmer o el gps se está comportando diferente a la ultima vez, tengo que realizar pruebas en el laboratorio.
+
+#### Por hacer
+1. Pruebas de Antijammer con 3 gps teltonika al mismo tiempo y registrar: Tiempo de detección/Distancia del jammer/iempo de aviso despues de apagar el jammer.
+2. Enviar correo a Jonhatan o la persona encargada con explicación formal del Antijammer.
+3. Pauta de pruebas de Jammer.
+4. Revisión de la configuración del Antijammer, realizar pruebas de detección en el camión HKRT-77.
+5. Comprar sensores de puerta de vehículo tipo pulsador.
+
+### Caiquen
+1. Se habla con Edison y está satisfecho con el funcionamiento desde el viernes. Me comenta que quiere seguir con las intalaciones y me pregunta como lo hacemos desde ahora. Le comneto esto a Diego y me dice que la plataforma que le mostré a Edison(Ecu monitor) es la antigua y no es lo que vendemos realmente (Telemetría). Que dejemos funcionando el módulo Telemetría unos días y que ahí el va a hablar con Juvenal por los temas comerciales.
+2. Actualmente se están enviando datos que se pueden ver en el Módulo Ecu monitor (módulo antiguo).
+3. Por alguna razón no se ven en el módulo Telemetría. Según yo es porque me falto agregar una configuración en el Caiquen.
+2. Se recupera un Caiquen, el del FDPY-13.
+
+#### Por Hacer
+1. Arreglar configuración del Caiquen para envíe toda la información.
+2. Explicarle a Edison la nueva plataforma y que la prueben durante 3 días.
+
+# Miercoles 7 de Marzo
+### Antijammer
+
+1. Se realizó una instalación en un Mercedez Atego 084433 con teltonika id 6579 configuración 60(s) 0(s).Se instaló al lado izquierdo del voltante.
+2. Faltó revisar funcionamiento.
+3. Se instaló pushbotton más no  led.
+
 # Martes 6 de Marzo
 #### Caiquen
 Se trabaja en el BVZK-14 durante todala tarde Se probaron 3 GPS Syrus 2g de Safecar y 3 GPS Syrus 2G de TRLira. Se probaron 2 tipos de Caiquen.
