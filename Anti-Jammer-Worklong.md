@@ -1,5 +1,59 @@
 Welcome to the Jammer-react Worklog!
 
+# Miércoles 28 de marzo
+
+# Martes 27 de marzo
+
+### Antijammer 
+1. Se realiza prueba en Gamboa.
+2. Se habla con Jonathan, se le explica el sistema y se le muestra el funcionamiento con el jammer encendido.
+3. Jonathan quedó satisfecho, le gusto el sistema y dijo que lo iba a hablar con sus jefes.
+
+### Consideraciones
+1. Qué pasa si el se enciende el jammer dentro del vehículo y nunca se abre la puerta? el vehiculo no se va a detener. 
+2. Al parecer el tiempo de detección es el mismo pero varía según el GPS. Revisar esto en el laboratorio.
+3. Jonathan ya no trabajará en Gamboa desde el Lunes, agendar otra reunión con Gamboa.
+
+### Por hacer
+1. Reprogramar algoritmo de detección para considerar el caso cuando no se abre la puerta y el jammer está encedido.
+2. Revisar tiempo de detección de jammer de varios GPS.
+3. Agendar reunión con Gamboa para mostrar nuevamente el sistema.
+
+### Caiquen
+1. Se revisa el FJSX-67 ID 1351 Syrus 2G. El GPS por alguna razón que desconozco estaba desconfigurada la conexión serial.
+2. Se reconfigura y comienza a enviar los datos a la plataforma.
+
+### Consideraciones
+1. Hacer un manual de revisión para cuando los Caiquen fallen. Agregar que la conexión serial puede desconfigurarse y que se puede arreglar de forma remota.
+
+### Por hacer 
+1. Revisión del FJSX-67 ID 1351 Syrus 2G.
+
+# Lunes 26 de marzo
+### Antijammer
+1. Se agenda una prueba en Gamboa para el martes 27 a las 14:00.
+2. Se realizan pruebas con 9 GPS. Grupos de 3 con diferentes configuraciones: High Sensitive, Medium Sensitive y Low Sensitive.
+
+### Consideraciones
+1. Las pruebas aún no son concluyentes, el comportamiento de la detección es variable. 
+2. No tengo mucho tiempo para hacer pruebas porque corto la señal y las personas no pueden trabajar.
+3. Existen variaciones de detección entre modelos de GPS teltonika.
+4. Aún no tengo claro como estandarizar la detección.
+
+### Por hacer
+1. Pruebas de detección durante mucho tiempo.
+2. Agregar complejidad al algoritmo de jammer.
+
+### Caiquen
+1. Se revisa el Volvo FH 2018 patente KGWZ-14 ID 5963 Teltonika / KGWZ-14 QA ID 4757 Syrus 2G (tiene dos GPS). Los reportes son enviados con éxito a la plataforma.
+2. Se revisa el Freighliner Cascadia patente KBBF-14 ID 6399 Teltonika / ID 6790 Syrus 2G. Los reportes son enviados con éxito a la plataforma.
+3. Se instala en el Freighliner Cascadia FJSX-67 ID 1351 Syrus 2G. Dejó de enviar reportes desde el jueves 22.
+
+### Por hacer
+1. Revisar con Edison la validez de los datos.
+2. Revisar conformidad de información entregada.
+3. Constrastar datos de la plataforma con los de Trlira.
+4. Revisar camión FJSX-67.
 
 
 # Lunes 19 de marzo
