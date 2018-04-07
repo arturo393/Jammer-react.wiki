@@ -1,6 +1,13 @@
 Welcome to the Jammer-react Worklog!
+# Miercoles 4 de Abril
 
-# Miércoles 28 de marzo
+### Antijammer
+1. Se cotiza en china cuanto cuesta producir 200 unidades del antijammer.
+2. Se realizan preubas de detección. Se deja configurado como HIgh sensitive , Timeout = 20(s) porque la detección en la oficina dura 20 segundos.
+
+### Caiquen
+1. Se revisan con Edison y Nestor , las dieferencias de valores entre el sistema caiquen y e sistema de ellos.
+
 
 # Martes 27 de marzo
 
