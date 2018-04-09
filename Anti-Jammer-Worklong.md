@@ -1,4 +1,19 @@
 Welcome to the Jammer-react Worklog!
+# Lunes 9 de Abril
+### Antijammer 
+1. Se instala en Urbantrans vehículo volvo CBVJ54 gps teltónika id 6411.
+
+
+### Caiquen 
+
+1. Se revisan los datos de Petroleo de Trlira.
+2. Se ingregan nuevos datos de viajes.
+3. Los resultados no son concluyentes. 
+4. El ción FJSX-67 dejó de marcar.
+
+
+
+
 # Miercoles 4 de Abril
 
 ### Antijammer
