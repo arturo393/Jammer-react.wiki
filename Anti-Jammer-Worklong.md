@@ -1,8 +1,15 @@
 Welcome to the Jammer-react Worklog!
+
+# Martes 10 de Abril
+### Antijammer
+1. Se habla con Jesus de Teltonika para entender el funcionamiento del detector de Jammer.
+2. Se comienza en el diseño del prototipo v2.
+### Caiquen
+1. Analizamos algunas rutas con TrLira y me di cuenta que tienen varias fallas en sus rutas. Los rendimientos no le dan parecidos. 
 # Lunes 9 de Abril
 ### Antijammer 
 1. Se instala en Urbantrans vehículo volvo CBVJ54 gps teltónika id 6411.
-
+2. Se envía cotización a Fumax, PCBCart y a Elecrow.
 
 ### Caiquen 
 
