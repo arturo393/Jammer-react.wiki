@@ -1,5 +1,10 @@
 Welcome to the Jammer-react Worklog!
-
+# Miercoles 11 de Abril
+### Caiquen
+1. Se habla con Guala para revisar los datos de EcuMonitor. En EcuMonitor se encuentran los datos instantáneos de las rutas.
+2. Se le presenta la Herramienta EcuMonitor para que revise los datos de combustible. Para nestor es más fácil y asertado manejar EcuMonitor.
+3. Se habla con Nestor de Trlira y revisamos los datos del KBBF-14 y el KGWZ-14. Existen diferencias en los valores de 
+ combustible que maneja Nestor, en donde se estaría cargando más de lo que se usa en ruta. Debido  a esto por lo que va a revisar 
 # Martes 10 de Abril
 ### Antijammer
 1. Se habla con Jesus de Teltonika para entender el funcionamiento del detector de Jammer.
