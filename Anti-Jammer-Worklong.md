@@ -1,4 +1,18 @@
 Welcome to the Jammer-react Worklog!
+# Lunes 2 de Mayo
+### Antijammer
+Se realizan los preparativos para pruebas de Urbantrans.
+Se programa la nueva configuración del Antijammer.
+### Caiquen
+Se revisa la factibilidad de instalar en las máquinas de Movitec. El resumen
+
+1. Komatsu no se puede leer.
+2. Caterpillar tiene un código propietario y solo se podría leer RPM. Hay que probar. 
+3. Volvo. Hay que probar.
+
+Por otro lado estuve revisando el 775 y los datos se ven reflejados en Telemetría. 
+
+
 # Miercoles 11 de Abril
 ### Caiquen
 1. Se habla con Guala para revisar los datos de EcuMonitor. En EcuMonitor se encuentran los datos instantáneos de las rutas.
