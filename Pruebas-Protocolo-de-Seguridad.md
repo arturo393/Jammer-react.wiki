@@ -1,7 +1,7 @@
 # Introducción
 Este documento explica la pauta de pruebas a seguir para verificar que el antijammer este funcionando correctamente.
 
-## Pruebas Antijammer
+## Antijammer
 
 ### Pruebas de jammer y apertura de puerta.
 1-. Activar Jammer.
@@ -15,6 +15,7 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 3-. Verificar el encendido y apagado del cortacorriente en la secuencia: 3 (s) activo / 10 (s) desactivo / 3 (s) activo (s) / 10 (s) desactivo / activo permanentemente.
 4-. Desactivar el corta corriente desde plataforma y apagar el jammer.
 
+## Puerta Segura
 ### Pruebas de la Puerta seguna
 1-. Encender el motor del vehículo hasta que el Led rojo se encienda. Mantener la puerta cerrada.
 2-. Apagar el motor, presionar el pulsador y abrir la puerta. 
