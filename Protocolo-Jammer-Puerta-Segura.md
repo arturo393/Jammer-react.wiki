@@ -2,9 +2,11 @@
 
 Anti-Jammer
 -----------------------
-El Anti-Jammer debe poseer protección para cuando el GPS pierda la conexión. Para esto el protocolo  es el siguiente:
+## Objetivo
+El Anti-Jammer debe poseer protección para cuando el GPS pierda la conexión po causa de un ataque de Jammer.
+## Protocolo
 
-1. Si se detecta Jammer y alguna puerta del vehíclo se abre, se activa el corta corriente y el motor se detiene.
+1. Si se detecta Jammer y durant la detección alguna puerta del vehíclo se abre, se activa el corta corriente.
 2. Si se detecta Jammer durante 2 minutos, el corta corriente se activa según la siguiente secuencia: 3 segundos activo, 10 segundos desactivo, 3 segundos activo, 10 segundos desactivo y finalmente activo. Esta secuencia es para darle al chofer la posibilidad de encender el vehículo y estacionarlo de forma segura.
 3. En ambos casos es posible instalar una bocina para dar alarma cuando el corta corriente se active (Urbantrans).
 4. En ambos casos cuando el corta corriente se active, para poder encender el vehículo nuevamente, es necesario desactivar el corta corriente desde la plataforma ingresando una contraseña.
