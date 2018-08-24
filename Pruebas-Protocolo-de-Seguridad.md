@@ -4,10 +4,10 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 ## Antijammer
 
 ### Pruebas de jammer y apertura de puerta.
-1-. Activar Jammer.
-2-. Esperar a la luz verde que encienda que indica detección de jammer.
-3-. Abrir la puerta y verificar que el corta corriente se active.
-4-. Desactivar el corta corriente desde plataforma y apagar el jammer.
+1.- Activar Jammer.
+2.- Esperar a la luz verde que encienda que indica detección de jammer.
+3.- Abrir la puerta y verificar que el corta corriente se active.
+4-.- Desactivar el corta corriente desde plataforma y apagar el jammer.
 
 ### Pruebas de jammer por más de 2 minutos
 1-. Activar Jammer.
