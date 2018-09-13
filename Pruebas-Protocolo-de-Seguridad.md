@@ -17,8 +17,8 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 
 ## Puerta Segura
 ### Pruebas de la Puerta seguna
-1-. Encender el motor del vehículo hasta que el Led rojo se encienda. Mantener la puerta cerrada.
-2-. Apagar el motor, presionar el pulsador y abrir la puerta. 
-3-. Volver a abrir la puerta, simular entrar al vehícul. Encender el motor hasta que el led rojo se encianda y mantener la puerta cerrada.
-4-. Con el motor ecendido abrir la puerta y verificar que el corta corriente se active.
-5-. Desactivar el corta corriente desde plataforma y apagar el jammer.
+1-. Encender el motor del vehículo y esperar 30 (s) hasta que el Led naranjo se encienda. Mantener las puerta cerradas.
+2-. Apagar el motor, presionar el pulsador y abrir la puerta. Revisar que el motor no se apague.
+3-. Volver a abrir la puerta, simular entrar al vehículo. Encender el motor y esperar durante 30 (s) hasta que el led naranjo se encianda y mantener la puerta cerrada.
+4-. Con el motor ecendido abrir la puerta y verificar que el led naranjo se apague y esperar 1 minuto para que el corta corriente se active.
+5-. Desactivar el corta corriente desde plataforma con el comando JAMER_DEMO_ACTIVAR.
