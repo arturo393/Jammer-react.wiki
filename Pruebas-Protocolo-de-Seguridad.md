@@ -20,7 +20,7 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 2. **No corta la corriente**. *Es posible que la placa esté quemada. Solo hay que cambar el microcontrolador.*
 
 ## Puerta Segura
-### Pruebas de la Puerta seguna
+### Pruebas de la Puerta segura
 1. Encender el motor del vehículo y esperar 30 (s) hasta que el Led naranjo se encienda. Mantener las puerta cerradas.
 2. Apagar el motor, presionar el pulsador y abrir la puerta. Revisar que el motor no se apague.
 3. Volver a abrir la puerta, simular entrar al vehículo. Encender el motor y esperar durante 30 (s) hasta que el led naranjo se encianda y mantener la puerta cerrada.
