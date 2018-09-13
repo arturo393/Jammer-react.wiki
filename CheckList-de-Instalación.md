@@ -8,6 +8,7 @@
 * [ ] Led rojo y led naranjo de 3mm o 5mm, con las resistencias de 10 kohm dependiendo de los requerimientos.
 * [ ] Buzzer de 24 volt.
 * [ ] Pulsador.
+* [ ] Diodo.
 * [ ] Diagrama de instalación Anti-jammer.
 * [ ] Jammer.
 * [ ] Alargador especial para el inversor.
