@@ -22,17 +22,26 @@ Las puertas seguras es un protocolo de seguridad que activa el corta corriente c
 5. Si el protocolo no se cumple y se activa el corta corriente, el encargado del vehículo podra desactivar el corta corriente desde la plataforma con la opción de bloqueo motor.
 
 ## Protocolo 2
-> sName = state Name;
-> 
-> function vProtocolTask(){
-> loop(){
-> if(sIgnition == ON)  >= 10s) sProtocol = ON;
-> if(sIgnition == OFF) >= 10s) sProtocol = OFF;
-> 
-> if( (sProtocol == ON) && sDoor(close to open)) sCC = ( SUSPEND(60) then ON );
-> if( (sProtocol == ON) && sPulse(1) ) sProtocol = SUSPEND(30s);
-> if (SUSPEND(30s) && sPulse(t) ) sProtocol = SUSPEND( Max(60s, t*20(s) );  
+```c++
+ sName = state Name;
+
+ function vProtocolTask(){
+ loop(){
+ if( sIgnition == ON)  >= 10s) sProtocol = ON;
+ if( sIgnition == OFF) >= 10s) sProtocol = OFF;
+ 
+ if( ( sProtocol == ON ) {
+
+    if( sDoor(close to open) ) 
+     sCC = ( SUSPEND(60) then ON );
+
+    if( sPulse(1) ) 
+     sProtocol = SUSPEND(30s);
+
+    if(SUSPEND(30s) && sPulse(t) ) 
+     sProtocol = SUSPEND( Max(60s, t*20(s) );  
+ }
+ 
 }
-
-
+```
 
