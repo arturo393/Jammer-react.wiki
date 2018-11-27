@@ -8,6 +8,7 @@ El Anti-Jammer debe poseer protección para cuando el GPS pierda la conexión po
 3. En ambos casos es posible instalar una bocina para dar alarma cuando el corta corriente se active.
 4. En ambos casos es necesario desactivar el corta corriente desde la plataforma con la opción de bloqueo de motor. Primero se bloquea y luego se activa.
 
+
 Puertas Seguras
 -------------------------
 ## Objetivo
@@ -19,3 +20,19 @@ Las puertas seguras es un protocolo de seguridad que activa el corta corriente c
 3. El protocolo dice: para abrir la puerta el chofer debe presionar un pulsador, que estará ubicado en el panel frontal del chofer, el cual le permitirá desactivar el modo seguro durante 7 segundos. Durante estos 7 segundos el LED en el panel frontal estará parpadeando y un buzzer estára sonando para indicar que puede abrir la puerta.
 4. Pasados los 7 segundos si el chofer mantiene la puerta abierta, tendra 20 segundos para apagar el motor y cerrar la puerta. Si cierra la puerta y apaga el motor, pasado 30 segundos se desactiva el modo seguro, si cierra la puerta y el motor está encendido, cuando abra la puerta nuevamente se apagará. Pasados los 7 segundos si el chofer mantiene la puerta cerrada y apaga el motor, el modo seguro se desactiva luego de 30 segundos.
 5. Si el protocolo no se cumple y se activa el corta corriente, el encargado del vehículo podra desactivar el corta corriente desde la plataforma con la opción de bloqueo motor.
+
+## Protocolo 2
+sName = state Name;
+
+function vProtocolTask(){
+loop(){
+ if(sIgnition == ON)  >= 10s) sProtocol = ON;
+ if(sIgnition == OFF) >= 10s) sProtocol = OFF;
+ 
+if( (sProtocol == ON) && sDoor(close to open)) sCC = ( SUSPEND(60) then ON );
+if( (sProtocol == ON) && sPulse(1) ) sProtocol = SUSPEND(30s);
+if (SUSPEND(30s) && sPulse(t) ) sProtocol = SUSPEND( Max(60s, t*20(s) );  
+}
+
+
+
