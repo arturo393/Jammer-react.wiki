@@ -8,6 +8,36 @@ El Anti-Jammer debe poseer protección para cuando el GPS pierda la conexión po
 3. En ambos casos es posible instalar una bocina para dar alarma cuando el corta corriente se active.
 4. En ambos casos es necesario desactivar el corta corriente desde la plataforma con la opción de bloqueo de motor. Primero se bloquea y luego se activa.
 
+## Protocolo 2
+```c++
+if ( sJammer == ON){
+ 
+ if( sDoor(3s) == ON)
+   sCC = ON;
+ 
+ if( sJammer == 2min){
+   sCC= ON;
+   sCC = SUSPEND(2s);
+   sCC= OFF;
+   sCC = SUSPEND(20s);
+   sCC= ON;
+   sCC = SUSPEND(2s);
+   sCC= OFF;
+   sCC = SUSPEND(20s);
+   sCC = ON;
+ }
+ if( sJammer >= 30min){
+   sCC = OFF;
+   sCC = SUSPEND(10min);
+ }
+
+ if(sJammer >=  42min){
+   sJammer = SUSPEND(FOREVER);
+ }
+
+}
+```
+
 
 Puertas Seguras
 -------------------------
