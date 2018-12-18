@@ -25,6 +25,7 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 5. Desactivar el corta corriente desde plataforma con el comando JAMER_DEMO_ACTIVAR.
 
 ### Posibles problemas
+
 **Problema: No se enciende la luz roja**.
 * Solución: Significa que no hay detección de jammer, entonces Revisar configuración de Syrus, volver a cargarsela. Dejar que el GPS transmita 2 mintuos y volver a probar.
 * Solución: Apagar Jammer dejar que el GPS reporte durante 2 minutos y volver a encender el jammer.
@@ -32,13 +33,13 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 **Problema: No corta la corriente**. 
 * Solución: Es posible que la placa esté quemada. Hay que cambar el microcontrolador.
 
-** Problema: Suena un buezzer cada 1 segundo**.
+**Problema: Suena un buezzer cada 1 segundo**.
 * Solución: Si se detecta motor encendido y puerta abierta, el buzzer va sonar. Hay que revisar el sensor de puerta y la ignición.
 
-** Problema: El corta corriente se activa solo luego de encender el vehículo**.
+**Problema: El corta corriente se activa solo luego de encender el vehículo**.
 * Solución: Recordar que el sistema se activa luego de estar la ignicióna activa durante 15 segundos, si el sensor de puerta no está instalado, el corta corriente se activara 30 segundos después de activarse el modo seguro. Hay que revisar el sensor de puerta.  
 
-** Problema: El comando desde plataforma no activa el corta corriente**.
+**Problema: El comando desde plataforma no activa el corta corriente**.
 * Solución: Debido a temas de cobertura de red, es posible que el GPS pierda conectividad con la plataforma en algunas zonas, sobre todo en las carreteras. Hay que forzar el comando a que se reenvie, luego esperar 20 minutos a que el GPS vuelva a tener conectivdad. 
 * Solución: En raras ocaciones, pero puede suceder, el GPS se queda colgado. Hay que desahabilitar el corta corriente siguiendo con la app de SAFECAR.(por desarrollar)
 
