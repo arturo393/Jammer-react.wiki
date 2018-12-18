@@ -11,35 +11,6 @@ El Anti-Jammer debe poseer protección para cuando el dispositivo pierda la cone
 ### Posibles errores
 1. **La señal de jammer queda activa**. Solución: Luego de 30 minutos , si la señal de jammer sigue ecendida se desactiva el corta corriente para que el vehículo pueda moverse. 
 
-## Protocolo 2
-
-```c++
-function vJammerTask(){
- if ( sJammer == ON){
- 
-  if( sDoor(3s) == ON)
-   sCC = ON;
- 
-  if( sJammer == 2min){
-   sCC= ON;
-   sCC = SUSPEND(2s);
-   sCC= OFF;
-   sCC = SUSPEND(20s);
-   sCC= ON;
-   sCC = SUSPEND(2s);
-   sCC= OFF;
-   sCC = SUSPEND(20s);
-   sCC = ON;
-  }
- 
-  if( sJammer >= 30min){
-   sCC = OFF;
-  }
- }
-}
-```
-
-
 Puertas Seguras
 -------------------------
 ## Objetivo
