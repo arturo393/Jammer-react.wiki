@@ -32,8 +32,8 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 **Problema: No corta la corriente**. 
 * Solución: Es posible que la placa esté quemada. Hay que cambar el microcontrolador.
 
-** Problema: Suena un buezzer cada 1 segundo.**
-* Solución: Si se detecta motor encendido y puerta abierta, el buzzer va sonar. Hay que revisar el sensor de puerta y la ignición.*
+** Problema: Suena un buezzer cada 1 segundo**.
+* Solución: Si se detecta motor encendido y puerta abierta, el buzzer va sonar. Hay que revisar el sensor de puerta y la ignición.
 
 ** Problema: El corta corriente se activa solo luego de encender el vehículo**.
 * Solución: Recordar que el sistema se activa luego de estar la ignicióna activa durante 15 segundos, si el sensor de puerta no está instalado, el corta corriente se activara 30 segundos después de activarse el modo seguro. Hay que revisar el sensor de puerta.  
