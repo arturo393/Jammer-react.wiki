@@ -1,7 +1,16 @@
 # Introducción
-Este documento explica la pauta de pruebas a seguir para verificar que el antijammer este funcionando correctamente.
+Este documento es una guía para el uso del sistema de antijammer, pautas de pruebas que verifican el funcionamiento correcto y soluciones a los problemas frecuentes.
 
-## Antijammer
+# Objetivo del Sistema Antijammer / Puerta Segura
+
+El sistema Anti-Jammer permite cortar la corriente del camión, haciendo que se detengam, para cuando el dispositivo GPS pierda la conexión por causa de un ataque de Jammer en la banda de 3G específicamente las redes GPRS/GSM. En paralelo, el sistema Puerta Segura posee un protocolo de seguridad que activa el corta corriente cuando las puertas del vehículo se abren sin permiso. Este protocolo fue diseñado para los casos de robos sin el uso del Anti-Jammer, es decir, en los casos cuando simplemente abren la puerta sin ningún tipo de permiso o identificación.
+
+El sistema Anti-jammer estará activo durante todo el tiempo mientras la batería del vehículo no esté cortada, independiente de que si el motor está encenedido o apagado. El chofer no debe hacer nada, el sistema funciona automáticamente. 
+
+El sistema Puerta-Segura solo se activa cuando el vehículo está encendido por más de 15 segundos y se desactiva cuando el vehiculo apaga por más de 10 segundos. En resumen, cada vez que el motor este encendido , el chofer debe presionar el pulsador para poder bajarse sin que el corta corriente se active.
+
+## Pruebas y funcionamiento
+Las pruebas describen el funcionamiento básico de ambos sitemas. 
 
 ### Pruebas de jammer y apertura de puerta.
 1. Dentro del vehículo, cerrar las puertas y activar Jammer.
@@ -18,11 +27,12 @@ Este documento explica la pauta de pruebas a seguir para verificar que el antija
 
 ## Puerta Segura
 ### Pruebas de la Puerta segura
-1. Encender el motor del vehículo y esperar 30 (s) hasta que el Led naranjo se encienda. Mantener las puerta cerradas.
-2. Apagar el motor, presionar el pulsador y abrir la puerta. Revisar que el motor no se apague.
-3. Volver a abrir la puerta, simular entrar al vehículo. Encender el motor y esperar durante 30 (s) hasta que el led naranjo se encianda y mantener la puerta cerrada.
-4. Con el motor ecendido abrir la puerta y verificar que el led naranjo se apague y esperar 1 minuto para que el corta corriente se active.
-5. Desactivar el corta corriente desde plataforma con el comando JAMER_DEMO_ACTIVAR.
+1. Encender el motor del vehículo y esperar 15 (s) hasta que el Led naranjo se encienda. Mantener las puerta cerradas.
+2. Presionar el pulsador y abrir la puerta. Revisar que el motor no se apague y que el led naranjo parpadee durante 30 segundos.
+3. Apagar el vehículo y esperar a que la luz naranja se apague.
+4. Cerrar la puerta, encender el motor y esperar durante 15 (s) hasta que el led naranjo se encienda.
+4. Con el motor ecendido abrir la puerta y verificar que el led naranjo se encienda cada medio segundo y esperar 1 minuto para que el corta corriente se active.
+5. Desactivar el corta corriente desde plataforma con el comando Jammer.
 
 ### Posibles problemas
 
