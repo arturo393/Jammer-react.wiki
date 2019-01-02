@@ -3,7 +3,7 @@ Este documento es una guía para el uso del sistema de antijammer, pautas de pru
 
 # Objetivo del Sistema Antijammer / Puerta Segura
 
-El sistema Anti-Jammer permite cortar la corriente del camión, haciendo que se detengam, para cuando el dispositivo GPS pierda la conexión por causa de un ataque de Jammer en la banda de 3G específicamente las redes GPRS/GSM. En paralelo, el sistema Puerta Segura posee un protocolo de seguridad que activa el corta corriente cuando las puertas del vehículo se abren sin permiso. Este protocolo fue diseñado para los casos de robos sin el uso del Anti-Jammer, es decir, en los casos cuando simplemente abren la puerta sin ningún tipo de permiso o identificación.
+El sistema Anti-Jammer permite cortar la corriente del camión cuando el dispositivo GPS pierda la conexión por causa de un ataque de Jammer en la banda de 3G específicamente las redes GPRS/GSM. En paralelo, el sistema Puerta Segura posee un protocolo de seguridad que activa el corta corriente cuando las puertas del vehículo se abren sin permiso. Este protocolo fue diseñado para los casos cuando simplemente abren la puerta sin ningún tipo de permiso o identificación.
 
 El sistema Anti-jammer estará activo durante todo el tiempo mientras la batería del vehículo no esté cortada, independiente de que si el motor está encenedido o apagado. El chofer no debe hacer nada, el sistema funciona automáticamente. 
 
